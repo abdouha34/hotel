@@ -1,0 +1,2 @@
+# hotel
+hotels in algeria
